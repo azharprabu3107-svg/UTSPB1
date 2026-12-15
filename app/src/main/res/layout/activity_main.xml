@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/ink" android:padding="20dp" android:text="LAJUR" android:textColor="#FFFFFF" android:textSize="36sp" android:fontFamily="sans-serif-condensed" android:textStyle="bold|italic" />
+<View android:layout_width="match_parent" android:layout_height="4dp" android:background="@color/marka" />
+<com.google.android.material.button.MaterialButtonToggleGroup xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16dp" app:singleSelection="true" app:selectionRequired="true" app:checkedButton="@+id/all">
+<Button android:id="@+id/all" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Semua" />
+<Button android:id="@+id/car" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mobil" />
+<Button android:id="@+id/motor" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Motor" />
+</com.google.android.material.button.MaterialButtonToggleGroup>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" /></ScrollView></LinearLayout>

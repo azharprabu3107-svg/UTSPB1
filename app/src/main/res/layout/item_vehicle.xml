@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="20dp" android:layout_marginBottom="2dp">
+<TextView android:id="@+id/name" style="@style/Title" />
+<TextView android:id="@+id/specs" style="@style/Text" />
+<TextView android:id="@+id/plate" style="@style/Plate" />
+<TextView android:id="@+id/price" style="@style/Title" android:textSize="18sp" android:gravity="end" />
+</LinearLayout>

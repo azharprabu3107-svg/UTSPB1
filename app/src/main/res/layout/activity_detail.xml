@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<TextView android:id="@+id/name" style="@style/Title" />
+<TextView android:id="@+id/plate" style="@style/Plate" />
+<TextView android:id="@+id/specs" style="@style/Text" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+<Button android:id="@+id/minus" style="?attr/materialButtonOutlinedStyle" android:layout_width="64dp" android:layout_height="52dp" android:text="−" android:contentDescription="Kurangi hari" />
+<TextView android:id="@+id/days" style="@style/Title" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" />
+<Button android:id="@+id/plus" style="?attr/materialButtonOutlinedStyle" android:layout_width="64dp" android:layout_height="52dp" android:text="+" android:contentDescription="Tambah hari" /></LinearLayout>
+<TextView style="@style/Text" android:text="Total (diskon 10% mulai 7 hari)" />
+<TextView android:id="@+id/total" style="@style/Title" android:textSize="34sp" />
+<Button android:id="@+id/book" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="Sewa kendaraan" android:backgroundTint="@color/marka" android:textColor="@color/ink" />
+<Button android:id="@+id/share" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="Bagikan" style="?attr/materialButtonOutlinedStyle" />
+</LinearLayout></ScrollView>

@@ -1,0 +1,8 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<TextView android:id="@+id/summary" style="@style/Title" />
+<TextView style="@style/Text" android:text="Ambil kendaraan di Stasiun Gambir (contoh)" />
+<Button android:id="@+id/map" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="Lihat lokasi" style="?attr/materialButtonOutlinedStyle" />
+<EditText android:id="@+id/inputName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nama penyewa" android:inputType="textPersonName" android:minHeight="52dp" />
+<EditText android:id="@+id/inputPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nomor HP" android:inputType="phone" android:minHeight="52dp" />
+<Button android:id="@+id/confirm" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="Buat pesanan" android:backgroundTint="@color/marka" android:textColor="@color/ink" />
+</LinearLayout></ScrollView>
